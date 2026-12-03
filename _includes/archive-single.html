@@ -80,7 +80,7 @@
             </div>
           {% else %}
             {% assign venue_text = post.venue | replace: '(Oral)', '(<strong>Oral</strong>)' %}
-            <p><i>{{ venue_text }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
+            <p><i>{{ venue_text }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}{% if post.acceptance_rate %} <span class="pub-acceptance">&middot; {{ post.acceptance_rate }} acceptance rate</span>{% endif %}</p>
           {% endif %}
         {% endif %}
         {% if post.also_in %}

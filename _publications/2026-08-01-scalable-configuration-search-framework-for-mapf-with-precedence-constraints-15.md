@@ -2,14 +2,24 @@
 title: "A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints"
 collection: publications
 permalink: /publication/2026-08-01-scalable-configuration-search-framework-for-mapf-with-precedence-constraints-15
-date: 2026-08-01
-venue_short: 'Under review'
-status: 'Under review, 2026'
-pub_type: preprint
+date: 2027-02-16
+venue: "AAAI Conference on Artificial Intelligence (AAAI)"
+venue_short: 'AAAI 2027'
+acceptance_rate: '13.2%'
+pub_type: conference
 authors:
   - Viraj Parimi
   - Brian C. Williams
 summary: "Extends configuration-based search to precedence-constrained goals by tracking task progress and donating priority to the robots that must finish prerequisites, scaling to 6,000 robots."
+abstract: |-
+  Multi-Agent Path Finding with Precedence Constraints (MAPF-PC) requires agents to visit ordered goal sequences while satisfying arbitrary acyclic dependencies among goals. Existing MAPF-PC solvers coordinate complete single-agent paths with CBS-PC providing completeness and optimality but demonstrated only at the scale of dozens of agents, while PBS-PC reaches hundreds by sacrificing both guarantees. Scalable MAPF methods based on priority inheritance and lazy configuration search do not transfer directly to MAPF-PC because active goals depend on task progress, and an agent blocked by precedence constraints may be unable to resolve the blockage itself. We extend these paradigms to MAPF-PC by augmenting joint configurations with task progress and introducing precedence donation, which propagates priority through the dependency graph to agents that own the blocking goals. Building on this mechanism, we introduce three planners. PIBT-PC is a fast online solver that constructs one joint move at a time but is incomplete. LaCAM-PC embeds PIBT-PC within lazy configuration search to revisit earlier coordination decisions, achieving completeness. LaCAM\*-PC further retains and rewires the explored configuration graph, providing anytime improvement and eventual optimality. We also release a benchmark of over 5,000 fixed-assignment instances spanning fourteen maps, varying goal-sequence lengths and precedence structures. Our methods solve up to 91.7% of these instances, compared with 2.6% and 24.0% for CBS-PC and PBS-PC respectively, while remaining within 3% of their sum of loss on jointly solved instances. They can also scale to instances with up to 6,000 agents and 12,000 goals, more than an order of magnitude beyond the previously reported MAPF-PC frontier.
+bibtex: |-
+  @inproceedings{parimi2027scalable,
+    title     = {A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints},
+    author    = {Parimi, Viraj and Williams, Brian C.},
+    booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
+    year      = {2027}
+  }
 header:
   teaser: MAPF_PC_runtime.png
   teaser_alt: "Runtime against instances solved for CBS-PC, PBS-PC, PIBT-PC, LaCAM-PC, and LaCAM*-PC"

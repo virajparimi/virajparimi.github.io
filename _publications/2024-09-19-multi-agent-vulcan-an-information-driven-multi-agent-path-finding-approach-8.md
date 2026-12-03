@@ -5,6 +5,7 @@ permalink: /publication/2024-09-19-multi-agent-vulcan-an-information-driven-mult
 date: 2024-09-19
 venue: 'IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Oral Pitch'
 venue_short: 'IROS 2024'
+acceptance_rate: '47.5%'
 pub_type: conference
 authors:
   - Jake Olkin*

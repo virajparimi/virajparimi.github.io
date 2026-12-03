@@ -7,6 +7,7 @@ redirect_from:
 date: 2026-06-28
 venue: "International Conference on Automated Planning and Scheduling (ICAPS)"
 venue_short: 'ICAPS 2026'
+acceptance_rate: '22.7%'
 pub_type: conference
 also_in:
   - 'ICAPS PRL 2025 (Talk)'

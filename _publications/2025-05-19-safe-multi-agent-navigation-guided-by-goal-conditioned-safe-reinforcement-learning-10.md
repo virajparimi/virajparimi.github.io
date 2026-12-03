@@ -5,6 +5,7 @@ permalink: /publication/2025-05-19-safe-multi-agent-navigation-guided-by-goal-co
 date: 2025-05-19
 venue: 'IEEE International Conference on Robotics and Automation (ICRA)'
 venue_short: 'ICRA 2025'
+acceptance_rate: '37.8%'
 pub_type: conference
 also_in:
   - "NeurIPS IMOL 2024"

@@ -5,6 +5,7 @@ permalink: /publication/2025-09-27-diffusion-guided-multi-arm-motion-planning-11
 date: 2025-09-27
 venue: 'Conference on Robot Learning (CoRL)'
 venue_short: 'CoRL 2025'
+acceptance_rate: '35.7%'
 pub_type: conference
 also_in:
   - "RSS MRS 2025"
