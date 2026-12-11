@@ -11,8 +11,23 @@ authors:
   - Viraj Parimi
   - Brian C. Williams
 summary: "Extends configuration-based search to precedence-constrained goals by tracking task progress and donating priority to the robots that must finish prerequisites, scaling to 6,000 robots."
+links:
+  - label: Paper
+    url: https://arxiv.org/abs/2612.10390
+    icon: file-pdf
+    btn_class: btn--primary
+  - label: Code
+    url: https://github.com/virajparimi/scalable-mapf-pc
+    icon: code
+  - label: Website
+    url: https://scalable-mapf-pc-mers.csail.mit.edu/
+    icon: globe
+  - label: Video
+    page_only: true
+    url: https://youtu.be/nSIiJNAe19k
+    icon: file-video
 abstract: |-
-  Multi-Agent Path Finding with Precedence Constraints (MAPF-PC) requires agents to visit ordered goal sequences while satisfying arbitrary acyclic dependencies among goals. Existing MAPF-PC solvers coordinate complete single-agent paths with CBS-PC providing completeness and optimality but demonstrated only at the scale of dozens of agents, while PBS-PC reaches hundreds by sacrificing both guarantees. Scalable MAPF methods based on priority inheritance and lazy configuration search do not transfer directly to MAPF-PC because active goals depend on task progress, and an agent blocked by precedence constraints may be unable to resolve the blockage itself. We extend these paradigms to MAPF-PC by augmenting joint configurations with task progress and introducing precedence donation, which propagates priority through the dependency graph to agents that own the blocking goals. Building on this mechanism, we introduce three planners. PIBT-PC is a fast online solver that constructs one joint move at a time but is incomplete. LaCAM-PC embeds PIBT-PC within lazy configuration search to revisit earlier coordination decisions, achieving completeness. LaCAM\*-PC further retains and rewires the explored configuration graph, providing anytime improvement and eventual optimality. We also release a benchmark of over 5,000 fixed-assignment instances spanning fourteen maps, varying goal-sequence lengths and precedence structures. Our methods solve up to 91.7% of these instances, compared with 2.6% and 24.0% for CBS-PC and PBS-PC respectively, while remaining within 3% of their sum of loss on jointly solved instances. They can also scale to instances with up to 6,000 agents and 12,000 goals, more than an order of magnitude beyond the previously reported MAPF-PC frontier.
+  Multi-Agent Path Finding with Precedence Constraints (MAPF-PC) requires agents to visit ordered goal sequences while satisfying arbitrary acyclic dependencies among goals. Existing MAPF-PC solvers coordinate complete single-agent paths with CBS-PC providing completeness and optimality but demonstrated only at the scale of dozens of agents, while PBS-PC reaches hundreds by sacrificing both guarantees. Scalable MAPF methods based on priority inheritance and lazy configuration search do not transfer directly to MAPF-PC because active goals depend on task progress, and an agent blocked by precedence constraints may be unable to resolve the blockage itself. We extend these paradigms to MAPF-PC by augmenting joint configurations with task progress and introducing precedence donation, which propagates priority through the dependency graph to agents that own the blocking goals. Building on this mechanism, we introduce three planners. PIBT-PC is a fast online solver that constructs one joint move at a time but is incomplete. LaCAM-PC embeds PIBT-PC within lazy configuration search to revisit earlier coordination decisions, achieving completeness. LaCAM\*-PC further retains and rewires the explored configuration graph, providing anytime improvement and eventual optimality. We also release a benchmark of over 5,000 fixed-assignment instances spanning fourteen maps, varying goal-sequence lengths and precedence structures. Our methods solve up to 91.7% of the 5,020 standard instances, compared with 2.6% and 24.0% for CBS-PC and PBS-PC respectively, and the LaCAM variants remain within 3% of their sum of loss on jointly solved instances. They can also scale to instances with up to 6,000 agents and 12,000 goals, more than an order of magnitude beyond the previously reported MAPF-PC frontier.
 bibtex: |-
   @inproceedings{parimi2027scalable,
     title     = {A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints},
@@ -36,7 +51,7 @@ Existing solvers for MAPF with precedence constraints plan complete paths for in
   <figcaption>(a) When the precedence order decides which robot goes first, robot 1 is planned first and parks at A, which seals robot 2 in the dead end with no path to B. (b) Planning one joint move at a time lets robot 1 step aside so that robot 2 can leave the dead end first, and A is still completed before B.</figcaption>
 </figure>
 
-Across 5,020 instances on fourteen maps, LaCAM\*-PC **solves 91.7% of instances within 30 seconds**, compared with 24.0% for PBS-PC and 2.6% for CBS-PC, and the planners **scale to warehouse instances with 6,000 robots and 12,000 goals**.
+Across 5,020 instances on twelve maps, LaCAM\*-PC **solves 91.7% of instances within 30 seconds**, compared with 24.0% for PBS-PC and 2.6% for CBS-PC, and the planners **scale to warehouse instances with 6,000 robots and 12,000 goals**.
 
 <figure class="page__lead-media" style="max-width: 560px; margin-left: auto; margin-right: auto;">
   <img src="/images/MAPF_PC_runtime.png" alt="Runtime against the percentage of 5,020 instances solved for each planner" loading="lazy">
