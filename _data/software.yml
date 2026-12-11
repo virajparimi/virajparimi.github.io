@@ -1,5 +1,11 @@
 # Open-source software listed on the Projects page, newest first.
 # venue and paper_url point to the publication page on this site; leave them out when there is none.
+- name: scalable-mapf-pc
+  url: https://github.com/virajparimi/scalable-mapf-pc
+  short: "Configuration search for MAPF with precedence constraints"
+  venue: "AAAI 2027"
+  paper_url: /publication/2026-08-01-scalable-configuration-search-framework-for-mapf-with-precedence-constraints-15
+
 - name: rb-safe-visual-mapf
   url: https://github.com/virajparimi/rb-safe-visual-mapf
   short: "Risk-bounded multi-robot visual navigation"
