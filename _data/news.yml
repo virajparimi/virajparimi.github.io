@@ -1,5 +1,8 @@
 # Home-page news, newest first. date is YYYY-MM. type is paper, talk, award, career, milestone or press (sets the icon and colour).
 # Text is Markdown. Follow the site prose rules (no colons, semicolons or dashes).
+- date: 2026-12
+  type: paper
+  text: "[Preference-modulated planning with MoMo](/publication/2026-05-01-momo-conditioned-contrastive-representation-learning-for-preference-modulated-planning-16) accepted at **ICLR 2027**!"
 - date: 2026-11
   type: paper
   text: "[Configuration search for MAPF with precedence constraints](/publication/2026-08-01-scalable-configuration-search-framework-for-mapf-with-precedence-constraints-15) accepted at **AAAI 2027**!"

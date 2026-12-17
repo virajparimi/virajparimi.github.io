@@ -2,11 +2,11 @@
 title: "MoMo: Conditioned Contrastive Representation Learning for Preference-Modulated Planning"
 collection: publications
 permalink: /publication/2026-05-01-momo-conditioned-contrastive-representation-learning-for-preference-modulated-planning-16
-date: 2026-05-01
-venue: 'arXiv:2605.08512'
-venue_short: 'Under review'
-status: 'Under review, 2026'
-pub_type: preprint
+date: 2027-04-26
+venue: "International Conference on Learning Representations (ICLR)"
+venue_short: 'ICLR 2027'
+pub_type: conference
+acceptance_rate: '25.5%'
 also_in:
   - 'ICAPS PRL 2026 (Talk)'
 authors:
@@ -15,10 +15,22 @@ authors:
   - Brian C. Williams
 summary: "Preference-conditioned contrastive representations let the tradeoff between path efficiency and risk exposure be adjusted at inference time, without retraining."
 links:
+  - label: Paper
+    url: https://openreview.net/forum?id=dWYdDrKqaH
+    icon: file-pdf
+    btn_class: btn--primary
   - label: arXiv
     url: https://arxiv.org/abs/2605.08512
     icon: file-pdf
-    btn_class: btn--primary
+abstract: |-
+  Temporally contrastive representation learning induces a latent structure that reduces long-horizon planning to inference in a low-dimensional linear system. However, existing contrastive planning work learns a single latent geometry that cannot distinguish among multiple valid behaviors, thereby preventing it from trading task efficiency against risk exposure for the same start-goal query. We introduce MoMo, a preference-conditioned contrastive planner allowing a scalar user preference to continuously modulate plan conservativeness at inference time, without retraining. MoMo learns a joint conditioning of the representation geometry and latent prediction operator via Feature-Wise Linear Modulation and low-rank neural modulation, respectively. We show that our formulation preserves the probability density ratio encoded in the representation space, which is required for inference-driven contrastive planning, while retaining its inference-time efficiency. Across six environments, MoMo smoothly adapts plan safety to user preferences, yielding improved temporal and preferential consistency compared to state-augmentation baselines.
+bibtex: |-
+  @inproceedings{syed2027momo,
+    title     = {MoMo: Conditioned Contrastive Representation Learning for Preference-Modulated Planning},
+    author    = {Syed, Yusuf and Parimi, Viraj and Williams, Brian C.},
+    booktitle = {International Conference on Learning Representations (ICLR)},
+    year      = {2027}
+  }
 header:
   teaser: MoMo_teaser.png
   teaser_alt: "Conservative and aggressive plans from MoMo"
